@@ -1,6 +1,6 @@
 # lemon-paperplane-plugin-python
 
-Lemon Paperplane 的 Python 插件。
+LemonPaperplane 的 Python 插件。
 
 - 工具链 `python`：发现 uv / pyenv / conda（base 与 envs）/ Homebrew / python.org / Xcode / 系统 / Windows py 启动器的解释器，版本从文件读取；用 uv 下载安装（`UV_PYTHON_INSTALL_MIRROR` 镜像）。本机没有 uv 时自动从 PyPI 镜像下载 uv 的 wheel 到插件数据目录。
 - 识别：pyproject.toml、requirements*.txt、setup.py/cfg、Pipfile、environment.yml、manage.py、带 `__main__` 的脚本；包管理器 uv / Poetry / PDM / Pipenv / conda / pip。工程根用 Claims 认领自己的子目录（包、docs、tests、vendor 里的内嵌库），前端等其他语言子工程保留为独立模块。

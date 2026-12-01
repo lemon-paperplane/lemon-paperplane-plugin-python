@@ -2,7 +2,7 @@
   "id": "python",
   "name": "%plugin.name%",
   "version": "0.1.0",
-  "vendor": "Lemon Paperplane",
+  "vendor": "LemonPaperplane",
   "description": "%plugin.description%",
   "icon": "icons/python.svg",
   "category": "language",
